@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Davidson Pollar Advocacia - Sociedade Individual de Advocacia em Santo Antônio de Jesus/BA. OAB/BA 52.246.">
+    <title>Davidson Pollar Advocacia | OAB/BA 52.246</title>
+    <style>
+        :root {
+            --verde-musgo: #233628;
+            --verde-medio: #344e3b;
+            --dourado: #c5a059;
+            --dourado-hover: #b08d47;
+            --fundo: #f4f6f5;
+            --branco: #ffffff;
+            --texto: #1e2420;
+            --texto-suave: #525c55;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; scroll-behavior: smooth; }
+        body { background-color: var(--fundo); color: var(--texto); line-height: 1.65; }
+        
+        /* Navegação */
+        nav {
+            background-color: var(--verde-musgo);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--dourado);
+        }
+        .logo { color: var(--branco); font-weight: 700; font-size: 1.2rem; letter-spacing: 0.5px; text-decoration: none; }
+        .logo span { color: var(--dourado); }
+        .nav-links a { color: #e2e8e4; text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--dourado); }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, #1b2b1f 0%, var(--verde-musgo) 100%);
+            color: var(--branco);
+            padding: 5rem 5% 4.5rem;
+            text-align: center;
+        }
+        header .badge {
+            display: inline-block;
+            background: rgba(197, 160, 89, 0.15);
+            color: var(--dourado);
+            border: 1px solid var(--dourado);
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            letter-spacing: 1px;
+        }
+        header h1 { font-size: 2.5rem; max-width: 800px; margin: 0 auto 1rem; line-height: 1.2; }
+        header p { font-size: 1.15rem; color: #d0d9d3; max-width: 680px; margin: 0 auto 2rem; }
+        .btn-principal {
+            display: inline-block;
+            background-color: var(--dourado);
+            color: #162219;
+            padding: 1rem 2.2rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .btn-principal:hover { background-color: var(--dourado-hover); transform: translateY(-2px); }
+
+        /* Conteúdo Geral */
+        .container { max-width: 1080px; margin: 3.5rem auto; padding: 0 1.5rem; }
+        .secao-titulo { text-align: center; margin-bottom: 2.5rem; }
+        .secao-titulo h2 { font-size: 1.9rem; color: var(--verde-musgo); margin-bottom: 0.5rem; }
+        .secao-titulo .linha { width: 60px; height: 3px; background: var(--dourado); margin: 0 auto; }
+
+        /* Sobre */
+        .sobre-box {
+            background: var(--branco);
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--verde-musgo);
+            margin-bottom: 4rem;
+        }
+        .sobre-box p { color: var(--texto-suave); margin-bottom: 1rem; font-size: 1.05rem; }
+
+        /* Grid Áreas de Atuação */
+        .grid-areas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+        .card-area {
+            background: var(--branco);
+            padding: 2rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            border-top: 4px solid var(--dourado);
+        }
+        .card-area h3 { color: var(--verde-musgo); font-size: 1.15rem; margin-bottom: 0.75rem; }
+        .card-area p { color: var(--texto-suave); font-size: 0.95rem; }
+
+        /* Contato e Localização */
+        .contato-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            background: var(--branco);
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+        }
+        .info-item { margin-bottom: 1.2rem; }
+        .info-item strong { display: block; color: var(--verde-musgo); font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; }
+        .info-item span { color: var(--texto-suave); font-size: 1rem; }
+
+        /* Política de Privacidade (LGPD) */
+        .lgpd-box {
+            background: #eaeFEA;
+            padding: 2rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--texto-suave);
+            margin-bottom: 2rem;
+        }
+        .lgpd-box h3 { color: var(--verde-musgo); margin-bottom: 0.8rem; font-size: 1.1rem; }
+
+        /* Rodapé Oficial (Dados CNPJ para Meta Business) */
+        footer {
+            background-color: #141f17;
+            color: #c4cdc7;
+            padding: 3rem 5% 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--dourado);
+        }
+        footer .razao { color: var(--branco); font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
+        footer p { margin-bottom: 0.4rem; }
+        footer .aviso-oab { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #28382c; font-size: 0.8rem; color: #8c9990; }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.85rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#" class="logo">DAVIDSON POLLAR <span>ADVOCACIA</span></a>
+    <div class="nav-links">
+        <a href="#sobre">O Escritório</a>
+        <a href="#atuacao">Áreas de Atuação</a>
+        <a href="#contato">Contato</a>
+        <a href="#privacidade">Privacidade</a>
+    </div>
+</nav>
+
+<header>
+    <div class="badge">SOCIEDADE INDIVIDUAL DE ADVOCACIA • OAB/BA 52.246</div>
+    <h1>Assessoria e Consultoria Jurídica com Rigor Técnico e Ética</h1>
+    <p>Atuação especializada na defesa dos direitos de servidores públicos, trabalhadores, segurados e consumidores em Santo Antônio de Jesus e toda a Bahia.</p>
+    <a href="https://wa.me" target="_blank" class="btn-principal">Falar com o Escritório pelo WhatsApp</a>
+</header>
+
+<div class="container">
+    <section id="sobre">
+        <div class="secao-titulo">
+            <h2>Sobre o Escritório</h2>
+            <div class="linha"></div>
+        </div>
+        <div class="sobre-box">
+            <p>A <strong>Davidson Santana Sociedade Individual de Advocacia</strong> (<strong>Davidson Pollar Advocacia</strong>) atua de forma personalizada e estratégica na prevenção e solução de litígios administrativos e judiciais.</p>
+            <p>Com sede no centro comercial de Santo Antônio de Jesus/BA, o escritório preza pela transparência no atendimento, acompanhamento processual contínuo e estrita observância ao Código de Ética e Disciplina da Ordem dos Advogados do Brasil.</p>
+        </div>
+    </section>
+
+    <section id="atuacao">
+        <div class="secao-titulo">
+            <h2>Áreas de Atuação</h2>
+            <div class="linha"></div>
+        </div>
+        <div class="grid-areas">
+            <div class="card-area">
+                <h3>Direito Administrativo e Servidor Público</h3>
+                <p>Defesa de direitos estatutários, pisos salariais profissionais, adicionais de insalubridade/periculosidade, progressões de carreira e processos administrativos.</p>
+            </div>
+            <div class="card-area">
+                <h3>Direito do Trabalho</h3>
+                <p>Reclamações trabalhistas, cálculo e cobrança de verbas rescisórias, horas extras, reconhecimento de vínculo e consultoria preventiva.</p>
+            </div>
+            <div class="card-area">
+                <h3>Direito Previdenciário</h3>
+                <p>Requerimentos e revisões de aposentadorias, auxílio por incapacidade temporária, pensão por morte e Benefício de Prestação Continuada (BPC/LOAS).</p>
+            </div>
+            <div class="card-area">
+                <h3>Direito Civil e do Consumidor</h3>
+                <p>Elaboração e revisão de contratos, ações indenizatórias, responsabilidade civil, direito das famílias e demandas contra instituições financeiras.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="secao-titulo">
+            <h2>Localização e Atendimento</h2>
+            <div class="linha"></div>
+        </div>
+        <div class="contato-grid">
+            <div>
+                <div class="info-item">
+                    <strong>Endereço Comercial</strong>
+                    <span>Rua Gorgônio José de Araújo, nº 113, Andar 2, Salas 201 e 202, Centro, Santo Antônio de Jesus - BA, CEP 44.430-086</span>
+                </div>
+                <div class="info-item">
+                    <strong>Telefone / WhatsApp Oficial</strong>
+                    <span>(71) 9 9392-6390</span>
+                </div>
+                <div class="info-item">
+                    <strong>E-mail Institucional</strong>
+                    <span>pollar.advogado@hotmail.com</span>
+                </div>
+            </div>
+            <div>
+                <div class="info-item">
+                    <strong>Horário de Atendimento</strong>
+                    <span>Segunda a Sexta-feira, das 08:00 às 18:00</span>
+                </div>
